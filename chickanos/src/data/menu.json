@@ -61,42 +61,48 @@
    "id": "monday-promo",
    "cat": "deals",
    "name": "Monday Promo",
-   "price": 75.0,
-   "desc": "Monday special"
+   "price": 75,
+   "desc": "Monday special",
+   "image": "/images/menu/monday-promo.webp"
   },
   {
    "id": "tuesday-two",
    "cat": "deals",
    "name": "Tuesday Two",
-   "price": 75.0,
-   "desc": "Tuesday special"
+   "price": 75,
+   "desc": "Tuesday special",
+   "image": "/images/menu/tuesday-two.webp"
   },
   {
    "id": "woza-wednesday",
    "cat": "deals",
    "name": "Woza Wednesday",
-   "price": 75.0,
-   "desc": "Wednesday special"
+   "price": 75,
+   "desc": "Wednesday special",
+   "image": "/images/menu/woza-wednesday.webp"
   },
   {
    "id": "thursday-two",
    "cat": "deals",
    "name": "Thursday Two",
-   "price": 75.0,
-   "desc": "Thursday special"
+   "price": 75,
+   "desc": "Thursday special",
+   "image": "/images/menu/thursday-two.webp"
   },
   {
    "id": "lekker-friday",
    "cat": "deals",
    "name": "Lekker Friday",
-   "price": 75.0,
-   "desc": "Friday special"
+   "price": 75,
+   "desc": "Friday special",
+   "image": "/images/menu/lekker-friday.webp"
   },
   {
    "id": "buy-1-chickos-wrap-get-1-free",
    "cat": "deals",
    "name": "Buy 1 Chickos Wrap, Get 1 Free",
-   "price": 75.0
+   "price": 75,
+   "image": "/images/menu/buy-1-chickos-wrap-get-1-chickos-wrap-free.webp"
   },
   {
    "id": "buy-1-grilled-1-4-chicken-get-1-free",
@@ -117,43 +123,50 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/buy-1-grilled-1-4-chicken-pap-get-1-free.webp"
   },
   {
    "id": "buy-1-spicy-rice-strips-get-1-free",
    "cat": "deals",
    "name": "Buy 1 Spicy Rice & Strips, Get 1 Free",
-   "price": 69.9
+   "price": 69.9,
+   "image": "/images/menu/buy-1-spicy-rice-strips-get-1-free.webp"
   },
   {
    "id": "2-grilled-chicken-burgers-buy-1-get-1-free",
    "cat": "deals",
    "name": "2 Grilled Chicken Burgers (Buy 1, Get 1 Free)",
-   "price": 69.9
+   "price": 69.9,
+   "image": "/images/menu/2-grilled-chicken-burger-buy-1-get-1-free.webp"
   },
   {
    "id": "breakfast-combo-1",
    "cat": "breakfast",
    "name": "Breakfast Combo 1",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/breakfast-combo-1.webp"
   },
   {
    "id": "breakfast-combo-2",
    "cat": "breakfast",
    "name": "Breakfast Combo 2",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/breakfast-combo-2.webp"
   },
   {
    "id": "toasted-cheese",
    "cat": "breakfast",
    "name": "Toasted Cheese",
-   "price": 24.9
+   "price": 24.9,
+   "image": "/images/menu/toasted-cheese.webp"
   },
   {
    "id": "toasted-tomato",
    "cat": "breakfast",
    "name": "Toasted Tomato",
-   "price": 24.9
+   "price": 24.9,
+   "image": "/images/menu/toasted-tomato.webp"
   },
   {
    "id": "1-4-chicken",
@@ -183,7 +196,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/1-4-chicken.webp"
   },
   {
    "id": "1-2-chicken",
@@ -213,7 +227,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/1-2-chicken.webp"
   },
   {
    "id": "full-chicken",
@@ -243,37 +258,43 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/full-chicken.webp"
   },
   {
    "id": "2-full-chicken-chips",
    "cat": "chicken",
    "name": "2 Full Chicken + Chips",
-   "price": 279.9
+   "price": 279.9,
+   "image": "/images/menu/2-full-chicken-chips.webp"
   },
   {
    "id": "full-pack-grilled-chicken",
    "cat": "chicken",
    "name": "Full Pack Grilled Chicken",
-   "price": 199.9
+   "price": 199.9,
+   "image": "/images/menu/full-pack-grilled-chicken.webp"
   },
   {
    "id": "value-meal",
    "cat": "chicken",
    "name": "Value Meal",
-   "price": 189.9
+   "price": 189.9,
+   "image": "/images/menu/value-meal.webp"
   },
   {
    "id": "spicy-rice-strips",
    "cat": "chicken",
    "name": "Spicy Rice & Strips",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/spicy-rice-strips.webp"
   },
   {
    "id": "skewers-mexican-4-chips",
    "cat": "chicken",
    "name": "Skewers Mexican 4 + Chips",
-   "price": 99.9
+   "price": 99.9,
+   "image": "/images/menu/skewers-mexican-4-chips.webp"
   },
   {
    "id": "chicken-bucket",
@@ -339,7 +360,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/family-feast-6.webp"
   },
   {
    "id": "party-1",
@@ -360,7 +382,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/party-1-pap.webp"
   },
   {
    "id": "party-2",
@@ -381,7 +404,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/party-2-chips.webp"
   },
   {
    "id": "party-3",
@@ -402,61 +426,71 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/party-3-chips.webp"
   },
   {
    "id": "party-4-chips",
    "cat": "meals",
    "name": "Party 4 + Chips",
-   "price": 79.9
+   "price": 79.9,
+   "image": "/images/menu/party-4-chips.webp"
   },
   {
    "id": "party-5-chips",
    "cat": "meals",
    "name": "Party 5 + Chips",
-   "price": 99.9
+   "price": 99.9,
+   "image": "/images/menu/party-5-chips.webp"
   },
   {
    "id": "party-6-chips",
    "cat": "meals",
    "name": "Party 6 + Chips",
-   "price": 109.9
+   "price": 109.9,
+   "image": "/images/menu/party-6-chips.webp"
   },
   {
    "id": "party-7-chips",
    "cat": "meals",
    "name": "Party 7 + Chips",
-   "price": 119.9
+   "price": 119.9,
+   "image": "/images/menu/party-7-chips.webp"
   },
   {
    "id": "lunch-meal",
    "cat": "meals",
    "name": "Lunch Meal",
-   "price": 79.9
+   "price": 79.9,
+   "image": "/images/menu/lunch-meal.webp"
   },
   {
    "id": "dinner-date",
    "cat": "meals",
    "name": "Dinner Date",
-   "price": 139.9
+   "price": 139.9,
+   "image": "/images/menu/dinner-date.webp"
   },
   {
    "id": "fried-platter-option-1",
    "cat": "meals",
    "name": "Fried Platter (Option 1)",
-   "price": 399.9
+   "price": 399.9,
+   "image": "/images/menu/fried-platter-option-1.webp"
   },
   {
    "id": "grilled-platter-option-2",
    "cat": "meals",
    "name": "Grilled Platter (Option 2)",
-   "price": 399.9
+   "price": 399.9,
+   "image": "/images/menu/grilled-platter-option-2.webp"
   },
   {
    "id": "option-3-platter",
    "cat": "meals",
    "name": "Option 3 Platter",
-   "price": 349.9
+   "price": 349.9,
+   "image": "/images/menu/option-3.webp"
   },
   {
    "id": "6-spicy-wings",
@@ -482,37 +516,43 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/6-spicy-wings.webp"
   },
   {
    "id": "12-spicy-wings",
    "cat": "wings",
    "name": "12 Spicy Wings",
-   "price": 82.9
+   "price": 82.9,
+   "image": "/images/menu/12-spicy-wings.webp"
   },
   {
    "id": "16-spicy-wings-2-portions-chips",
    "cat": "wings",
    "name": "16 Spicy Wings + 2 Portions Chips",
-   "price": 129.9
+   "price": 129.9,
+   "image": "/images/menu/16-spicy-wings-2-portion-chips.webp"
   },
   {
    "id": "24-spicy-wings",
    "cat": "wings",
    "name": "24 Spicy Wings",
-   "price": 164.9
+   "price": 164.9,
+   "image": "/images/menu/24-spicy-wings.webp"
   },
   {
    "id": "25-spicy-wings",
    "cat": "wings",
    "name": "25 Spicy Wings",
-   "price": 159.9
+   "price": 159.9,
+   "image": "/images/menu/25-spicy-wings.webp"
   },
   {
    "id": "36-spicy-wings",
    "cat": "wings",
    "name": "36 Spicy Wings",
-   "price": 229.9
+   "price": 229.9,
+   "image": "/images/menu/36-spicy-wings.webp"
   },
   {
    "id": "spicy-wings-meal-8",
@@ -533,25 +573,29 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/spicy-wings-meal-8-chips.webp"
   },
   {
    "id": "spicy-wings-special-10-chips",
    "cat": "wings",
    "name": "Spicy Wings Special 10 + Chips",
-   "price": 79.9
+   "price": 79.9,
+   "image": "/images/menu/spicy-wings-special-10-chips.webp"
   },
   {
    "id": "spicy-wings-snack",
    "cat": "wings",
    "name": "Spicy Wings Snack",
-   "price": 29.9
+   "price": 29.9,
+   "image": "/images/menu/spicy-wings-snack.webp"
   },
   {
    "id": "fully-loaded-wing-box-meal",
    "cat": "wings",
    "name": "Fully Loaded Wing Box Meal",
-   "price": 79.9
+   "price": 79.9,
+   "image": "/images/menu/fully-loaded-wing-box-meal.webp"
   },
   {
    "id": "grilled-wings-6",
@@ -577,73 +621,85 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/grilled-wing-6.webp"
   },
   {
    "id": "grilled-wings-12",
    "cat": "wings",
    "name": "Grilled Wings 12",
-   "price": 99.9
+   "price": 99.9,
+   "image": "/images/menu/grilled-wing-12.webp"
   },
   {
    "id": "grilled-wings-20",
    "cat": "wings",
    "name": "Grilled Wings 20",
-   "price": 165.9
+   "price": 165.9,
+   "image": "/images/menu/grilled-wing-20.webp"
   },
   {
    "id": "4-dunked-wings",
    "cat": "wings",
    "name": "4 Dunked Wings",
-   "price": 44.9
+   "price": 44.9,
+   "image": "/images/menu/4-dunked-wings.webp"
   },
   {
    "id": "8-dunked-wings",
    "cat": "wings",
    "name": "8 Dunked Wings",
-   "price": 89.9
+   "price": 89.9,
+   "image": "/images/menu/8-dunked-wings.webp"
   },
   {
    "id": "dunked-wings-6-chips",
    "cat": "wings",
    "name": "Dunked Wings 6 + Chips",
-   "price": 69.9
+   "price": 69.9,
+   "image": "/images/menu/dunked-wing-6-chips.webp"
   },
   {
    "id": "12-chicken-tenders-dip",
    "cat": "wings",
    "name": "12 Chicken Tenders + Dip",
-   "price": 79.9
+   "price": 79.9,
+   "image": "/images/menu/12-chicken-tenders-dip.webp"
   },
   {
    "id": "24-chicken-tenders-dip",
    "cat": "wings",
    "name": "24 Chicken Tenders + Dip",
-   "price": 159.9
+   "price": 159.9,
+   "image": "/images/menu/24-tenders-dip.webp"
   },
   {
    "id": "36-chicken-tenders-dip",
    "cat": "wings",
    "name": "36 Chicken Tenders + Dip",
-   "price": 199.9
+   "price": 199.9,
+   "image": "/images/menu/36-chicken-tenders-dip.webp"
   },
   {
    "id": "dunked-12-chicken-tenders",
    "cat": "wings",
    "name": "Dunked 12 Chicken Tenders",
-   "price": 89.9
+   "price": 89.9,
+   "image": "/images/menu/dunked-12-chicken-tenders.webp"
   },
   {
    "id": "chicken-pops",
    "cat": "wings",
    "name": "Chicken Pops",
-   "price": 29.9
+   "price": 29.9,
+   "image": "/images/menu/chicken-pops.webp"
   },
   {
    "id": "dunked-chicken-pops",
    "cat": "wings",
    "name": "Dunked Chicken Pops",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/dunked-chicken-pops.webp"
   },
   {
    "id": "crispy-chicken-burger",
@@ -673,7 +729,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/crispy-chicken-burger.webp"
   },
   {
    "id": "tower-burger",
@@ -695,7 +752,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/tower-burger.webp"
   },
   {
    "id": "big-man-burger",
@@ -717,7 +775,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/big-man-burger.webp"
   },
   {
    "id": "hawaiian-burger",
@@ -739,7 +798,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/hawaiian-burger.webp"
   },
   {
    "id": "triple-burger",
@@ -761,7 +821,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/triple-burger.webp"
   },
   {
    "id": "dunked-burger",
@@ -783,91 +844,106 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/dunked-burger.webp"
   },
   {
    "id": "fully-loaded-burger-box-meal",
    "cat": "burgers",
    "name": "Fully Loaded Burger Box Meal",
-   "price": 79.9
+   "price": 79.9,
+   "image": "/images/menu/fully-loaded-burger-box-meal.webp"
   },
   {
    "id": "burger-box-4",
    "cat": "burgers",
    "name": "Burger Box 4",
-   "price": 199.9
+   "price": 199.9,
+   "image": "/images/menu/burger-box-4.webp"
   },
   {
    "id": "classic-cheese-burger-chips",
    "cat": "burgers",
    "name": "Classic Cheese Burger + Chips",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/classic-cheese-burger-chips.webp"
   },
   {
    "id": "double-classic-cheese-burger-chips",
    "cat": "burgers",
    "name": "Double Classic Cheese Burger + Chips",
-   "price": 59.9
+   "price": 59.9,
+   "image": "/images/menu/double-classic-cheese-burger-chips.webp"
   },
   {
    "id": "triple-classic-cheese-burger-chips",
    "cat": "burgers",
    "name": "Triple Classic Cheese Burger + Chips",
-   "price": 79.9
+   "price": 79.9,
+   "image": "/images/menu/triple-classic-cheese-burger-chips.webp"
   },
   {
    "id": "grilled-chilli-cheese-chicken-burger-chips",
    "cat": "burgers",
    "name": "Grilled Chilli Cheese Chicken Burger + Chips",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/grilled-chilli-cheese-chicken-burger-chips.webp"
   },
   {
    "id": "double-grilled-chicken-burger-chips",
    "cat": "burgers",
    "name": "Double Grilled Chicken Burger + Chips",
-   "price": 59.9
+   "price": 59.9,
+   "image": "/images/menu/double-grilled-chicken-burger-chips.webp"
   },
   {
    "id": "mini-burger-box-2",
    "cat": "burgers",
    "name": "Mini Burger Box 2",
-   "price": 29.9
+   "price": 29.9,
+   "image": "/images/menu/mini-burger-box-2.webp"
   },
   {
    "id": "mini-burger-2-chips",
    "cat": "burgers",
    "name": "Mini Burger 2 + Chips",
-   "price": 29.9
+   "price": 29.9,
+   "image": "/images/menu/mini-burger-2-chips.webp"
   },
   {
    "id": "mini-burger-3-chips",
    "cat": "burgers",
    "name": "Mini Burger 3 + Chips",
-   "price": 39.9
+   "price": 39.9,
+   "image": "/images/menu/mini-burger-3-chips.webp"
   },
   {
    "id": "mini-burger-4-beef",
    "cat": "burgers",
    "name": "Mini Burger 4 Beef",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/mini-burger-4-beef.webp"
   },
   {
    "id": "mini-burger-4-box",
    "cat": "burgers",
    "name": "Mini Burger 4 Box",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/mini-burger-4-box.webp"
   },
   {
    "id": "mini-burger-8-beef",
    "cat": "burgers",
    "name": "Mini Burger 8 Beef",
-   "price": 89.9
+   "price": 89.9,
+   "image": "/images/menu/mini-burger-8-beef.webp"
   },
   {
    "id": "mini-burger-8-box",
    "cat": "burgers",
    "name": "Mini Burger 8 Box",
-   "price": 89.9
+   "price": 89.9,
+   "image": "/images/menu/mini-burger-8-box.webp"
   },
   {
    "id": "chicken-wrap",
@@ -889,7 +965,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/chicken-wrap.webp"
   },
   {
    "id": "chicken-cheese-wrap",
@@ -911,7 +988,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/chicken-cheese-wrap.webp"
   },
   {
    "id": "hawaiian-wrap",
@@ -933,7 +1011,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/hawaiian-wrap.webp"
   },
   {
    "id": "sweet-chilli-wrap",
@@ -955,7 +1034,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/sweet-chilli-wrap.webp"
   },
   {
    "id": "tangy-spicy-wrap",
@@ -977,7 +1057,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/tangy-spicy-wrap.webp"
   },
   {
    "id": "grilled-chilli-cheese-wrap",
@@ -999,7 +1080,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/grilled-chilli-cheese-wrap.webp"
   },
   {
    "id": "dunked-wrap",
@@ -1021,91 +1103,106 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/dunked-wrap.webp"
   },
   {
    "id": "chicken-sandwich-chips",
    "cat": "wraps",
    "name": "Chicken Sandwich & Chips",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/chicken-sandwich-chips.webp"
   },
   {
    "id": "green-salad",
    "cat": "salads",
    "name": "Green Salad",
-   "price": 39.9
+   "price": 39.9,
+   "image": "/images/menu/green-salad.webp"
   },
   {
    "id": "large-grilled-chicken-salad",
    "cat": "salads",
    "name": "Large Grilled Chicken Salad",
-   "price": 49.9
+   "price": 49.9,
+   "image": "/images/menu/large-grilled-chicken-salad.webp"
   },
   {
    "id": "large-green-salad-1-4-chicken",
    "cat": "salads",
    "name": "Large Green Salad & 1/4 Chicken",
-   "price": 59.9
+   "price": 59.9,
+   "image": "/images/menu/large-green-salad-1-4-chicken.webp"
   },
   {
    "id": "large-green-salad-fillets",
    "cat": "salads",
    "name": "Large Green Salad & Fillets",
-   "price": 59.9
+   "price": 59.9,
+   "image": "/images/menu/large-green-salad-fillets.webp"
   },
   {
    "id": "large-green-salad-4-grilled-fillets",
    "cat": "salads",
    "name": "Large Green Salad & 4 Grilled Fillets",
-   "price": 99.9
+   "price": 99.9,
+   "image": "/images/menu/large-green-salad-4-grilled-fillets.webp"
   },
   {
    "id": "large-green-salad-4-grilled-chicken-skewers",
    "cat": "salads",
    "name": "Large Green Salad & 4 Grilled Chicken Skewers",
-   "price": 99.9
+   "price": 99.9,
+   "image": "/images/menu/large-green-salad-4-grilled-chicken-skewers.webp"
   },
   {
    "id": "chips-medium-300g",
    "cat": "sides",
    "name": "Chips Medium 300g",
-   "price": 24.9
+   "price": 24.9,
+   "image": "/images/menu/chips-medium-300g.webp"
   },
   {
    "id": "chips-large-400g",
    "cat": "sides",
    "name": "Chips Large 400g",
-   "price": 29.9
+   "price": 29.9,
+   "image": "/images/menu/chips-large-400g.webp"
   },
   {
    "id": "chips-jumbo-900g",
    "cat": "sides",
    "name": "Chips Jumbo 900g",
-   "price": 74.9
+   "price": 74.9,
+   "image": "/images/menu/chips-jumbo-900g.webp"
   },
   {
    "id": "cheesy-chips-400g",
    "cat": "sides",
    "name": "Cheesy Chips 400g",
-   "price": 34.9
+   "price": 34.9,
+   "image": "/images/menu/chips-cheesy-400g.webp"
   },
   {
    "id": "chilli-cheesy-chips-400g",
    "cat": "sides",
    "name": "Chilli Cheesy Chips 400g",
-   "price": 34.9
+   "price": 34.9,
+   "image": "/images/menu/chips-chilli-cheesy-400g.webp"
   },
   {
    "id": "peri-peri-chips-350g",
    "cat": "sides",
    "name": "Peri-Peri Chips 350g",
-   "price": 29.9
+   "price": 29.9,
+   "image": "/images/menu/peri-peri-chips-350g.webp"
   },
   {
    "id": "potato-wedges-dip",
    "cat": "sides",
    "name": "Potato Wedges + Dip",
-   "price": 34.9
+   "price": 34.9,
+   "image": "/images/menu/potato-wedges-dip.webp"
   },
   {
    "id": "chip-sticks",
@@ -1117,85 +1214,99 @@
    "id": "pap-medium-450g",
    "cat": "sides",
    "name": "Pap Medium 450g",
-   "price": 10.0
+   "price": 10,
+   "image": "/images/menu/pap-medium-450g.webp"
   },
   {
    "id": "pap-large-900g",
    "cat": "sides",
    "name": "Pap Large 900g",
-   "price": 16.0
+   "price": 16,
+   "image": "/images/menu/pap-large-900g.webp"
   },
   {
    "id": "spicy-rice-large",
    "cat": "sides",
    "name": "Spicy Rice Large",
-   "price": 19.9
+   "price": 19.9,
+   "image": "/images/menu/spicy-rice-large.webp"
   },
   {
    "id": "spicy-rice-jumbo",
    "cat": "sides",
    "name": "Spicy Rice Jumbo",
-   "price": 29.99
+   "price": 29.99,
+   "image": "/images/menu/spicy-rice-jumbo.webp"
   },
   {
    "id": "snack-mix",
    "cat": "sides",
    "name": "Snack Mix",
-   "price": 29.9
+   "price": 29.9,
+   "image": "/images/menu/snack-mix.webp"
   },
   {
    "id": "add-cheese",
    "cat": "sides",
    "name": "Add Cheese",
-   "price": 5.0
+   "price": 5,
+   "image": "/images/menu/add-cheese.webp"
   },
   {
    "id": "hashbrown",
    "cat": "sides",
    "name": "Hashbrown",
-   "price": 10.0
+   "price": 10,
+   "image": "/images/menu/hashbrown.webp"
   },
   {
    "id": "buddy-loaf",
    "cat": "sides",
    "name": "Buddy Loaf",
-   "price": 8.0
+   "price": 8,
+   "image": "/images/menu/buddy-loaf.webp"
   },
   {
    "id": "bun-3s",
    "cat": "sides",
    "name": "Bun 3s",
-   "price": 20.0
+   "price": 20,
+   "image": "/images/menu/bun-3s.webp"
   },
   {
    "id": "kids-burger-meal-burger-chips",
    "cat": "kids",
    "name": "Kids Burger Meal (Burger + Chips)",
-   "price": 59.9
+   "price": 59.9,
+   "image": "/images/menu/kids-burger-meal-burger-chips.webp"
   },
   {
    "id": "kids-meal-nuggets-6",
    "cat": "kids",
    "name": "Kids Meal Nuggets 6",
-   "price": 59.9
+   "price": 59.9,
+   "image": "/images/menu/kids-meal-nuggets-6.webp"
   },
   {
    "id": "2-mini-burgers-chips-cappy-lucky-packet",
    "cat": "kids",
    "name": "2 Mini Burgers + Chips + Cappy + Lucky Packet",
-   "price": 59.9
+   "price": 59.9,
+   "image": "/images/menu/2-mini-burgers-chips-cappy-lucky-packet.webp"
   },
   {
    "id": "fried-chicken-chips-cappy-lucky-packet",
    "cat": "kids",
    "name": "Fried Chicken + Chips + Cappy + Lucky Packet",
-   "price": 59.9
+   "price": 59.9,
+   "image": "/images/menu/fried-chicken-chips-cappy-lucky-packet.webp"
   },
   {
    "id": "kids-lucky-pack-surprise",
    "cat": "kids",
    "name": "Kids Lucky Pack Surprise",
-   "price": 29.9
+   "price": 29.9,
+   "image": "/images/menu/kids-lucky-pack-surprise.webp"
   },
   {
    "id": "milkshake",
@@ -1260,7 +1371,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/bubblegum-milkshake.webp"
   },
   {
    "id": "mojito",
@@ -1285,19 +1397,22 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/mojito-strawberry.webp"
   },
   {
    "id": "cappuccino",
    "cat": "drinks",
    "name": "Cappuccino",
-   "price": 19.9
+   "price": 19.9,
+   "image": "/images/menu/cappuccino.webp"
   },
   {
    "id": "hot-chocolate",
    "cat": "drinks",
    "name": "Hot Chocolate",
-   "price": 24.9
+   "price": 24.9,
+   "image": "/images/menu/hot-chocolate.webp"
   },
   {
    "id": "soft-serve-cone",
@@ -1323,7 +1438,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/cone-soft-serve.webp"
   },
   {
    "id": "soft-serve-cup",
@@ -1349,7 +1465,8 @@
       }
      ]
     }
-   ]
+   ],
+   "image": "/images/menu/soft-serve-cup.webp"
   }
  ]
 }
