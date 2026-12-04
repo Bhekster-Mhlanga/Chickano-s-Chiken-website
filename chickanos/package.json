@@ -1,14 +1,25 @@
 {
   "name": "chickanos",
-  "version": "0.0.0",
   "private": true,
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview --host",
+    "format": "prettier --write .",
+    "images": "node scripts/optimize-images.mjs",
+    "predev": "node scripts/optimize-images.mjs",
+    "prebuild": "node scripts/optimize-images.mjs"
+  },
+  "dependencies": {
+    "@fontsource/lilita-one": "latest",
+    "@fontsource/nunito": "latest"
   },
   "devDependencies": {
-    "vite": "^8.3.6"
+    "vite": "latest",
+    "vite-plugin-handlebars": "latest",
+    "prettier": "latest",
+    "sharp": "latest"
   }
 }
