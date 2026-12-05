@@ -47,3 +47,14 @@
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:80;transform:translate(-50%,30px);padding:12px 20px;border-radius:999px;background:#1faa59;color:#fff;font-weight:800;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media (max-width:560px){.m-cards{grid-template-columns:1fr 1fr;gap:12px}.cb h3{font-size:1.05rem}.add{padding:8px 14px}.ph{font-size:2.4rem}.cf{flex-direction:column;align-items:flex-start}}
+.card{scroll-margin-top:190px}
+.card.flash{animation:flash 1s ease 3}
+@keyframes flash{50%{border-color:var(--ember);box-shadow:0 0 0 4px rgba(255,122,26,.45)}}
+.chips-wrap{display:flex;align-items:center;gap:8px}
+.chips{flex:1;min-width:0;position:relative;scroll-behavior:smooth}
+.c-arrow{flex:none;display:none;place-items:center;width:36px;height:36px;padding:0;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.14);color:#fff;cursor:pointer;transition:background .2s}
+.c-arrow svg{width:18px;height:18px}
+.c-arrow:hover:not(:disabled){background:var(--red);border-color:var(--red)}
+.c-arrow:disabled{opacity:.3;cursor:default}
+@media (hover:hover) and (pointer:fine){.c-arrow{display:grid}}
+@media (prefers-reduced-motion:reduce){.chips{scroll-behavior:auto}}
