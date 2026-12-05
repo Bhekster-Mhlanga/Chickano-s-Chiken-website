@@ -50,6 +50,7 @@
 .card{scroll-margin-top:190px}
 .card.flash{animation:flash 1s ease 3}
 @keyframes flash{50%{border-color:var(--ember);box-shadow:0 0 0 4px rgba(255,122,26,.45)}}
+
 .chips-wrap{display:flex;align-items:center;gap:8px}
 .chips{flex:1;min-width:0;position:relative;scroll-behavior:smooth}
 .c-arrow{flex:none;display:none;place-items:center;width:36px;height:36px;padding:0;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.14);color:#fff;cursor:pointer;transition:background .2s}
@@ -58,3 +59,4 @@
 .c-arrow:disabled{opacity:.3;cursor:default}
 @media (hover:hover) and (pointer:fine){.c-arrow{display:grid}}
 @media (prefers-reduced-motion:reduce){.chips{scroll-behavior:auto}}
+
