@@ -1,0 +1,7 @@
+/* Mobile navbar: menu button left, logo centred, cart right */
+@media (max-width:900px){
+ .nav-in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
+ .burger{grid-column:1;grid-row:1;justify-self:start;margin-left:0}
+ .logo{grid-column:2;grid-row:1;justify-self:center}
+ .cartbtn{grid-column:3;grid-row:1;justify-self:end}
+}
