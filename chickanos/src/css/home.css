@@ -42,12 +42,6 @@
 @media (max-width:700px){.hero{min-height:0}.slides{flex:none;min-height:0;aspect-ratio:2048/1448}}
 
 /* hero slideshow on PC: pictures stretched wider to fill the whole section width */
-@media (min-width:701px){
- .hero{min-height:0}
- .slides{flex:none;min-height:360px;aspect-ratio:16/9;max-height:calc(100svh - 84px - env(safe-area-inset-top,0px))}
- .slide .fill{display:none}
- .slide .fg{object-fit:contain}
-}
 
 /* belt cards: price only, no name */
 .pc-b{padding:8px 48px 10px 10px}
