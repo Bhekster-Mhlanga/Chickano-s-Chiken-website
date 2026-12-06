@@ -18,7 +18,7 @@ async function walk(dir) {
     if (dst && dst.mtimeMs >= src.mtimeMs) continue;
     const name = e.name.slice(0, -ext.length);
     await sharp(p)
-      .resize({ width: MAX[name] ?? 1200, withoutEnlargement: true })
+      .resize({ width: MAX[name] ?? (name.startsWith("slide-") ? 1920 : 1200), withoutEnlargement: true })
       .webp({ quality: name === "logo" ? 90 : 80 })
       .toFile(out);
     console.log("optimised", out);

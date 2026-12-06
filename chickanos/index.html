@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chickano’s Chicken – Fresh fried chicken at great prices</title>
 <meta name="description" content="Chickano’s Chicken has served affordable fried and grilled chicken for over 14 years. Order on WhatsApp from Lydenburg, Burgersfort, Acornhoek or Steelpoort.">
-<link rel="preload" as="image" href="/images/hero.webp" fetchpriority="high">
 {{> head}}
 <script type="module" src="/src/js/main.js"></script>
 </head>
@@ -14,7 +13,32 @@
 
 <main id="top">
  <section class="hero" aria-label="Welcome">
-  <a class="cta" href="/menu.html">View Menu</a>
+  <div class="slides" id="slides" aria-roledescription="carousel" aria-label="Featured offers">
+   <figure class="slide" data-until="2026-11-30">
+    <img class="fill" src="/images/hero/slide-1.webp" alt="" aria-hidden="true" loading="eager">
+    <img class="fg" src="/images/hero/slide-1.webp" alt="Black Friday, all day every day: a 7 piece party bucket of fried chicken for R99.90, from 1 to 30 November" loading="eager" decoding="async">
+   </figure>
+   <figure class="slide">
+    <img class="fill" src="/images/hero/slide-2.webp" alt="" aria-hidden="true" loading="eager">
+    <img class="fg" src="/images/hero/slide-2.webp" alt="New ice cream sundaes at R19.90 in banana, bubble gum, chocolate, strawberry, custard and lime, a flake sundae at R24.90 and soft serve at R19.90. Pictures are for illustration" loading="eager" decoding="async">
+   </figure>
+   <figure class="slide">
+    <img class="fill" src="/images/hero/slide-3.webp" alt="" aria-hidden="true" loading="lazy">
+    <img class="fg" src="/images/hero/slide-3.webp" alt="Fully loaded box meals at R79.90: a burger box meal, a wing box meal, a wrap box meal and a strips box meal, each with chips and a drink" loading="lazy" decoding="async">
+   </figure>
+   <figure class="slide">
+    <img class="fill" src="/images/hero/slide-4.webp" alt="" aria-hidden="true" loading="lazy">
+    <img class="fg" src="/images/hero/slide-4.webp" alt="Nugget bucket: 10 nuggets and a dip for R39.90, with a choice of creamy mayo or spicy honey ranch" loading="lazy" decoding="async">
+   </figure>
+   <figure class="slide">
+    <img class="fill" src="/images/hero/slide-5.webp" alt="" aria-hidden="true" loading="lazy">
+    <img class="fg" src="/images/hero/slide-5.webp" alt="Six spicy, dunked or honey hot wings with chips for R49.90 each, a crispy chicken burger meal for R59.90 and a chicken wrap meal for R69.90" loading="lazy" decoding="async">
+   </figure>
+  </div>
+  <div class="hero-bar">
+   <a class="cta" href="/menu.html">View Menu</a>
+   <div class="hdots" id="heroDots" role="group" aria-label="Choose a slide"></div>
+  </div>
   <div class="ticker" aria-label="Menu categories">
    <div class="track" id="track"></div>
   </div>

@@ -8,6 +8,7 @@ import { initFind } from "./find.js";
 import { initContact } from "./contact.js";
 import { initFranchising } from "./franchising.js";
 import { initShopBelt } from "./shop-belt.js";
+import { initHeroSlides } from "./hero-slides.js";
 
 initNav();
 initTicker();
@@ -19,3 +20,4 @@ initFind();
 initContact();
 initFranchising();
 initShopBelt();
+initHeroSlides();
