@@ -46,7 +46,7 @@
  .hero{min-height:0}
  .slides{flex:none;min-height:360px;aspect-ratio:16/9;max-height:calc(100svh - 84px - env(safe-area-inset-top,0px))}
  .slide .fill{display:none}
- .slide .fg{object-fit:fill}
+ .slide .fg{object-fit:contain}
 }
 
 /* belt cards: price only, no name */
