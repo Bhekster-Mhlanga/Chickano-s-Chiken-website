@@ -15,9 +15,9 @@ export function initShopBelt() {
   const card = (i) => {
     const price = (i.options ? "From " : "") + money(i.price);
     return `<li class="pc">
- <a class="pc-link" href="/menu.html#item-${i.id}" aria-label="${esc(i.name)}, ${price}. View details">
+ <a class="pc-link" href="/menu.html#item-${i.id}" title="${esc(i.name)}" aria-label="${esc(i.name)}, ${price}. View details">
   <div class="pc-ph">${i.image ? `<img src="${esc(i.image)}" alt="" loading="lazy">` : `<span aria-hidden="true">${icons[i.cat] || "🍗"}</span>`}</div>
-  <div class="pc-b"><span class="pc-n">${esc(i.name)}</span><span class="pc-p">${price}</span></div>
+  <div class="pc-b"><span class="pc-p">${price}</span></div>
  </a>
  <button class="pc-add" data-id="${i.id}" aria-label="${i.options ? "Choose options for" : "Add"} ${esc(i.name)}${i.options ? "" : " to order"}">+</button>
 </li>`;

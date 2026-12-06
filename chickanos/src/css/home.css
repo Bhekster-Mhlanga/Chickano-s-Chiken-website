@@ -41,5 +41,23 @@
 .hdots button[aria-current="true"]{background:var(--red);transform:scale(1.3)}
 @media (max-width:700px){.hero{min-height:0}.slides{flex:none;min-height:0;aspect-ratio:2048/1448}}
 
-/* footer on phones: logo block centred */
-@media (max-width:560px){.foot-grid>div:first-child{text-align:center}.foot .badge{margin-left:auto;margin-right:auto}}
+/* hero slideshow on PC: pictures stretched wider to fill the whole section width */
+@media (min-width:701px){
+ .hero{min-height:0}
+ .slides{flex:none;min-height:360px;aspect-ratio:16/9;max-height:calc(100svh - 84px - env(safe-area-inset-top,0px))}
+ .slide .fill{display:none}
+ .slide .fg{object-fit:fill}
+}
+
+/* belt cards: price only, no name */
+.pc-b{padding:8px 48px 10px 10px}
+.pc-p{font-size:1rem}
+
+/* footer on phones: centred logo only on top, Facebook icon moves under the email */
+.fb-m{display:none}
+@media (max-width:560px){
+ .foot-grid>div:first-child{text-align:center}
+ .foot .badge{margin-left:auto;margin-right:auto}
+ .foot-tag,.fb-d{display:none}
+ .fb-m{display:inline-grid;margin-top:6px}
+}
